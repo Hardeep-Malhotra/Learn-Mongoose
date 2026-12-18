@@ -4,7 +4,7 @@ A comprehensive, example-driven repository to master **Mongoose** with **MongoDB
 
 This repo is structured as a **hands-on reference lab** covering:
 
-- Schemas, Models, Queries  
+- Schemas, Models, Querie's  
 - Validation, Indexes, Virtuals  
 - Population & Referencing  
 - Middleware, Hooks & Plugin's  
