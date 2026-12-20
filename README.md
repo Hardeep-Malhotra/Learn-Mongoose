@@ -52,7 +52,7 @@ This repo is structured as a **hands-on reference lab** covering:
 - Pre-save and post-save hooks  
 - Custom plugins for reusable logic  
 
-### 7️⃣ Transactions
+### 7️⃣ Transaction's
 - Performing atomic operations using **Mongoose sessions**  
 - Ensuring data consistency across multiple documents  
 
