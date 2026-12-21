@@ -48,7 +48,7 @@ This repo is structured as a **hands-on reference lab** covering:
 - Referencing documents across collection's  
 - Using `populate()` for **relational-like behavior** in MongoDB  
 
-### 6️⃣ Middleware, Hooks & Plugins
+### 6️⃣ Middleware, Hooks & Plugin's
 - Pre-save and post-save hooks  
 - Custom plugins for reusable logic  
 
